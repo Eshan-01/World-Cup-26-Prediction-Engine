@@ -1,0 +1,49 @@
+Country,Group,Rest,Risk
+Mexico,A,6.5,1
+South Africa,A,6.5,16
+Korea Republic,A,6.5,18
+Czech Republic,A,6.5,16
+Canada,B,6.0,21
+Switzerland,B,6.0,8
+Qatar,B,6.0,9
+Bosnia and Herzegovina,B,6.0,15
+Brazil,C,5.5,21
+Morocco,C,5.5,25
+Haiti,C,5.5,30
+Scotland,C,5.5,25
+USA,D,5.0,23
+Paraguay,D,5.0,41
+Australia,D,5.0,26
+Turkey,D,5.0,37
+Germany,E,4.5,38
+Curacao,E,4.5,45
+Côte d'Ivoire,E,4.5,40
+Ecuador,E,4.5,34
+Netherlands,F,4.0,48
+Japan,F,4.0,57
+Tunisia,F,4.0,50
+Sweden,F,4.0,41
+Belgium,G,3.5,50
+Egypt,G,3.5,61
+IR Iran,G,3.5,64
+New Zealand,G,3.5,60
+Spain,H,3.0,54
+Cape Verde,H,3.0,58
+Saudi Arabia,H,3.0,63
+Uruguay,H,3.0,64
+France,I,2.5,64
+Senegal,I,2.5,62
+Norway,I,2.5,82
+Iraq,I,2.5,82
+Argentina,J,2.0,79
+Algeria,J,2.0,75
+Austria,J,2.0,73
+Jordan,J,2.0,90
+Portugal,K,1.5,83
+Uzbekistan,K,1.5,85
+Colombia,K,1.5,88
+DR Congo,K,1.5,86
+England,L,1.0,105
+Croatia,L,1.0,88
+Ghana,L,1.0,100
+Panama,L,1.0,100
